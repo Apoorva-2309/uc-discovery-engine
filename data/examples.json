@@ -1,0 +1,92 @@
+[
+  {
+    "id": "MR844",
+    "name": "Same professional again",
+    "text": "आप कुसुम को ही हमारे घर next booking पर भेजिए।",
+    "labels": {
+      "stage": "NXT",
+      "step": "RECALL",
+      "trigger": "-",
+      "turned_to": ["PREV"],
+      "repeat": "WILL",
+      "themes": ["value"],
+      "fix": "Y",
+      "reason": "Asks for the same pro next booking"
+    }
+  },
+  {
+    "id": "MR002",
+    "name": "Cancelled at the slot",
+    "text": "The service is very bad as they cancel at the booked time without intimation. I have experienced this twice in my booking for 3Times. I'm really fed-up with the service not trustworthy.",
+    "labels": {
+      "stage": "PRE",
+      "step": "BOOK",
+      "trigger": "-",
+      "turned_to": [],
+      "repeat": "NONE",
+      "themes": ["booking", "conduct"],
+      "fix": "N",
+      "reason": "Booking cancelled at slot time without notice, twice"
+    }
+  },
+  {
+    "id": "MR031",
+    "name": "Part not available",
+    "text": "it was fools Paradise, simply they will visit and go, if the activity need patience and time and simply they will say the part is not available,however the same part is available in handy in market, Th he technicians instant visit it was big scam,simple they will tell some problem,they will keep pause activity on app for three days than simple closes. 1 person found this review helpful",
+    "labels": {
+      "stage": "DUR",
+      "step": "DELIVER",
+      "trigger": "-",
+      "turned_to": [],
+      "repeat": "NONE",
+      "themes": ["conduct", "quality"],
+      "fix": "N",
+      "reason": "Technician claims part unavailable, job paused then closed"
+    }
+  },
+  {
+    "id": "MR530",
+    "name": "Hourly electrician price",
+    "text": "Tried for electrician...saw that its Rs.250 and Rs.99 for every 30 mins..Even I dont earn in the time and material manner. What if the person does slowly why should I pay for it...this will not be the model for India if it has to get the buyin of majority. Uninstalling right away 1 person found this review helpful",
+    "labels": {
+      "stage": "PRE",
+      "step": "CHOOSE",
+      "trigger": "-",
+      "turned_to": [],
+      "repeat": "LEFT",
+      "themes": ["pricing"],
+      "fix": "N",
+      "reason": "Time-based electrician pricing; uninstalled"
+    }
+  },
+  {
+    "id": "MR003",
+    "name": "Refund after cleaning",
+    "text": "we booked bathroom cleaning and the service person told that stains cannot be removed and he showed demo where it is not cleaned.and he told to close the job to get refund. we also closed the job but the AI is suggesting only 111 rs as refund. we paid rs. 744 and only rs.111 will be refunded means . how fair it is. I didn't expect this from urban. I need clarifications.AI bot is not allowing to contact customer care team.",
+    "labels": {
+      "stage": "AFT",
+      "step": "AFTER",
+      "trigger": "-",
+      "turned_to": [],
+      "repeat": "NONE",
+      "themes": ["refund", "support", "scope"],
+      "fix": "P",
+      "reason": "Partial refund after stains couldn't be removed; bot blocks support"
+    }
+  },
+  {
+    "id": "MR330",
+    "name": "What's in the package",
+    "text": "A viewer asks whether chimney cleaning is included in the roughly ₹899 complete-kitchen-cleaning package or must be booked separately.",
+    "labels": {
+      "stage": "PRE",
+      "step": "CHOOSE",
+      "trigger": "-",
+      "turned_to": [],
+      "repeat": "NONE",
+      "themes": ["scope"],
+      "fix": "Y",
+      "reason": "Is chimney cleaning in the kitchen package?"
+    }
+  }
+]

@@ -1,0 +1,188 @@
+{
+  "totals": {
+    "collected": 862,
+    "in_scope": 763,
+    "platforms": 12,
+    "linked_to_step": 472,
+    "no_link": 291
+  },
+  "tiles": [
+    {"value": 862, "label": "Collected"},
+    {"value": 763, "label": "In scope"},
+    {"value": 472, "label": "Linked to a step"},
+    {"value": 291, "label": "No link to booking again"}
+  ],
+  "steps": [
+    {"label": "Need", "fixable": 3, "partly": 0, "not_fixable": 0, "no_problem": 2},
+    {"label": "Recall", "fixable": 16, "partly": 0, "not_fixable": 0, "no_problem": 17},
+    {"label": "Choose", "fixable": 28, "partly": 14, "not_fixable": 54, "no_problem": 11},
+    {"label": "Book", "fixable": 24, "partly": 33, "not_fixable": 47, "no_problem": 1},
+    {"label": "Deliver", "fixable": 16, "partly": 16, "not_fixable": 75, "no_problem": 4},
+    {"label": "After", "fixable": 24, "partly": 57, "not_fixable": 29, "no_problem": 1}
+  ],
+  "fixability": [
+    {"key": "fixable", "label": "Fixable"},
+    {"key": "partly", "label": "Partly"},
+    {"key": "not_fixable", "label": "Not fixable"},
+    {"key": "no_problem", "label": "No problem"}
+  ],
+  "step_note": "Need and Recall have few complaints because people don't review a booking they never made; the survey covers them.",
+  "opportunities": [
+    {
+      "name": "Getting back to a trusted professional",
+      "brief": "In the brief",
+      "records": null,
+      "reach": null,
+      "link_to_booking_again": null,
+      "fixable_in_the_brief": null,
+      "evidence": null,
+      "applies_when_nothing_went_wrong": null,
+      "total": 22
+    },
+    {
+      "name": "Remembering and planning the next need",
+      "brief": "In the brief",
+      "records": null,
+      "reach": null,
+      "link_to_booking_again": null,
+      "fixable_in_the_brief": null,
+      "evidence": null,
+      "applies_when_nothing_went_wrong": null,
+      "total": 22
+    },
+    {
+      "name": "Sorting out problems after the job",
+      "brief": "In the brief",
+      "records": 81,
+      "reach": null,
+      "link_to_booking_again": null,
+      "fixable_in_the_brief": null,
+      "evidence": null,
+      "applies_when_nothing_went_wrong": null,
+      "total": null
+    },
+    {
+      "name": "Knowing what's included and the final cost",
+      "brief": "In the brief",
+      "records": null,
+      "reach": null,
+      "link_to_booking_again": null,
+      "fixable_in_the_brief": null,
+      "evidence": null,
+      "applies_when_nothing_went_wrong": null,
+      "total": null
+    },
+    {
+      "name": "Discovering other services the home needs",
+      "brief": "In the brief",
+      "records": null,
+      "reach": null,
+      "link_to_booking_again": null,
+      "fixable_in_the_brief": null,
+      "evidence": null,
+      "applies_when_nothing_went_wrong": null,
+      "total": null
+    },
+    {
+      "name": "Cancellations and no-shows",
+      "brief": "Outside the brief",
+      "records": null,
+      "reach": null,
+      "link_to_booking_again": null,
+      "fixable_in_the_brief": null,
+      "evidence": null,
+      "applies_when_nothing_went_wrong": null,
+      "total": null
+    },
+    {
+      "name": "Professional skill and conduct",
+      "brief": "Outside the brief",
+      "records": null,
+      "reach": null,
+      "link_to_booking_again": null,
+      "fixable_in_the_brief": null,
+      "evidence": null,
+      "applies_when_nothing_went_wrong": null,
+      "total": null
+    },
+    {
+      "name": "Price level",
+      "brief": "Outside the brief",
+      "records": null,
+      "reach": null,
+      "link_to_booking_again": null,
+      "fixable_in_the_brief": null,
+      "evidence": null,
+      "applies_when_nothing_went_wrong": null,
+      "total": null
+    }
+  ],
+  "negative_records": 301,
+  "top_complaints": [
+    {"theme": "Customer support", "count": 96, "share": 31.9},
+    {"theme": "Booking reliability", "count": 74, "share": 24.6},
+    {"theme": "Service quality", "count": 68, "share": 22.6},
+    {"theme": "Professional conduct", "count": 57, "share": 18.9},
+    {"theme": "Pricing", "count": 48, "share": 15.9},
+    {"theme": "App or technical issue", "count": 47, "share": 15.6},
+    {"theme": "Payment or refund", "count": 44, "share": 14.6},
+    {"theme": "Warranty", "count": 39, "share": 13.0},
+    {"theme": "Safety or property damage", "count": 33, "share": 11.0},
+    {"theme": "What's included", "count": 21, "share": 7.0},
+    {"theme": "Native product", "count": 20, "share": 6.6},
+    {"theme": "Value or convenience", "count": 4, "share": 1.3}
+  ],
+  "turned_to": [
+    {"label": "Local technician or shop", "count": 34},
+    {"label": "A professional they used before", "count": 16},
+    {"label": "Another app", "count": 14},
+    {"label": "Brand service centre", "count": 8},
+    {"label": "Did it themselves", "count": 4},
+    {"label": "Urban Company", "count": 3},
+    {"label": "Family, friends or neighbours", "count": 2},
+    {"label": "Society or building staff", "count": 1}
+  ],
+  "categories": [
+    {"category": "Unspecified / multiple", "records": 391, "say_they_return": 29, "say_they_return_pct": 7, "negative_pct": 25},
+    {"category": "Repairs & installation", "records": 131, "say_they_return": 15, "say_they_return_pct": 11, "negative_pct": 63},
+    {"category": "App / platform only", "records": 91, "say_they_return": 7, "say_they_return_pct": 8, "negative_pct": 38},
+    {"category": "Cleaning & pest control", "records": 82, "say_they_return": 5, "say_they_return_pct": 6, "negative_pct": 63},
+    {"category": "Salon, spa & massage", "records": 49, "say_they_return": 13, "say_they_return_pct": 27, "negative_pct": 37},
+    {"category": "Native products", "records": 19, "say_they_return": 0, "say_they_return_pct": 0, "negative_pct": 89}
+  ],
+  "bias": {
+    "negative_share": [
+      {"label": "All records", "percent": 39},
+      {"label": "Without complaint sites", "percent": 34},
+      {"label": "App stores only", "percent": 31}
+    ],
+    "note": "Removing complaint sites lowers the negative share from 39% to 34% (31% for app stores only), but the step pattern holds. The two top opportunities barely depend on complaint sites: 7% of trusted-professional records and 13% of planning-the-next-need records come from them, against 28% for sorting out problems after the job."
+  },
+  "survey": [
+    "77% act only on breakdowns.",
+    "42% call a past pro first, against 15% who open an app.",
+    "Urban Company wins 7 of 9 jobs when it is opened first, against 6 of 51 otherwise.",
+    "8 of 15 gradual problems are completed with Urban Company, against 3 of 22 sudden breakdowns."
+  ],
+  "golden_set": [
+    {"field": "Themes", "agreed": 17, "of": 20},
+    {"field": "Fixable", "agreed": 9, "of": 20},
+    {"field": "Repeat", "agreed": 9, "of": 20},
+    {"field": "Step", "agreed": 5, "of": 20},
+    {"field": "Turned to", "agreed": 3, "of": 20}
+  ],
+  "corrections": [
+    {
+      "wrong": "An early draft deck showed 412 mentions, 37% and 31% root-cause shares, 5 of 6 interviews, and a 13% return rate.",
+      "fix": "Removed. No engine run or interview backed those figures. Every figure now comes from the labelled records, the survey, or a public disclosure, and gaps stay blank."
+    },
+    {
+      "wrong": "The first-pass theme \"Product / after-sales\" was applied to 93 Play Store reviews.",
+      "fix": "Only about 20 of those reviews were about Native purifiers or locks, so the label was a catch-all. Every record was re-tagged from its text and labelled with the codebook. Native issues dropped out of the top themes."
+    },
+    {
+      "wrong": "A keyword rule tagged 28 Reddit records as Native products.",
+      "fix": "Those posts mentioned \"alternatives\", which contains the letters \"native\", and the pattern was not limited to whole words. Matching is now whole words. Native records in scope fell from 40 to 19."
+    }
+  ]
+}
